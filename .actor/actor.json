@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-edgar-filings-mcp",
+  "title": "SEC EDGAR Filings & Form D Search (Zero Proxy, MCP)",
+  "description": "Search SEC EDGAR full-text filings (10-K, 10-Q, 8-K, S-1, Form D) with company names, CIKs, dates, and filing URLs.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

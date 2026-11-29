@@ -1,0 +1,14 @@
+{
+  "name": "sec-edgar-filings-mcp",
+  "version": "1.0.0",
+  "description": "SEC EDGAR Full-Text Filings & Form D Search MCP Actor (Zero Proxy).",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/edgar.test.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}

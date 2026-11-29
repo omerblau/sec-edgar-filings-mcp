@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "form",
+          "fileDate",
+          "displayNames",
+          "ciks",
+          "adsh",
+          "secUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "form": {
+            "label": "Form",
+            "format": "text"
+          },
+          "fileDate": {
+            "label": "Filed Date",
+            "format": "text"
+          },
+          "displayNames": {
+            "label": "Entities",
+            "format": "array"
+          },
+          "ciks": {
+            "label": "CIKs",
+            "format": "array"
+          },
+          "adsh": {
+            "label": "Accession #",
+            "format": "text"
+          },
+          "secUrl": {
+            "label": "SEC Filing URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}
