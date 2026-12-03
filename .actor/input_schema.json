@@ -8,7 +8,8 @@
       "type": "string",
       "description": "Company name, keyword, or phrase to search inside SEC EDGAR filings.",
       "editor": "textfield",
-      "default": "artificial intelligence"
+      "default": "artificial intelligence",
+      "prefill": "\"Form D\""
     },
     "forms": {
       "title": "SEC Form Types",
@@ -25,7 +26,8 @@
       "description": "Maximum number of filing records to return (1 to 100).",
       "default": 20,
       "minimum": 1,
-      "maximum": 100
+      "maximum": 100,
+      "prefill": 10
     }
   }
 }
